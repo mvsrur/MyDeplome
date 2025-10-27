@@ -1,0 +1,26 @@
+@charset "utf-8";
+	.NormalCharacterStyle
+{
+	font-family : Gabriola;
+	font-size : 209px;
+	color : #736357;
+	color : rgb(115, 99, 87);
+}
+.NormalCharacterStyle1
+{
+	font-family : Bahnschrift;
+	font-weight : bold;
+	font-size : 396px;
+	line-height : 472.15px;
+	color : #736357;
+	color : rgb(115, 99, 87);
+}
+.NormalCharacterStyle2
+{
+	font-family : Bahnschrift;
+	font-weight : bold;
+	font-size : 395px;
+	line-height : 470.79px;
+	color : #736357;
+	color : rgb(115, 99, 87);
+}

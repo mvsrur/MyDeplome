@@ -1,0 +1,156 @@
+{
+    "home": "HOME",
+    "book-omline": "Book online",
+    "gallery": "gallery",
+    "contact-us": "contact",
+    "faq": "faq",
+    "faq-title": "FREQUENTLY ASKED QUESTIONS",
+    "SeeAllTours": "See All Tours",
+    "title":"The Roof of the World Festival",
+    "read-more": "READ MORE",
+    "book-now": "BOOK NOW",
+    "street-name":"Shirinshoh Shohtemur 16",
+    "region":"GBAO, Murgab",
+    "excursion" :"Excursions",
+    "fullDayTour":"FULL DAY SAFARI AKAMAS",
+    "pricePerVehicle":"Price per vehicle",
+    "person":"Person",
+    "buggy":"Buggy",
+    "quad":"Quad",
+    "popular-tours":"Popular Tours",
+    "guided-desert-quad":"Guided Desert Quad Safari Tour (350CC)",
+    "hour-span":"4 hr",
+
+   
+    "service-description":"Service Description",
+    "service-description-1": "We are providing a complete package through multiple activities on th 4-hour Quad Desert Safari: Sandboarding, Camels & Pictures. Drive across the sand dunes by ATV (Quad), you can enjoy a camel ride, sandboarding as well as many other exciting activities.",
+    "service-description-2":"Starting with the pick up from your hotel in a 4x4 Vehicle you will head off with your local guide to the desert. After a 45min-60min drive from Dubai, you will reach the Lahbab Red Dunes desert, you will get  20–25 minutes to relax and to do your camel ride there.",
+    "service-description-3":"Restroom and toilet facilities are also available.",
+    "service-description-4":"Once you are ready, the ride into the red dunes with your own Quadbike (Kawasaki- 350CC) will start.  Instruction and safety-gear will be provided. Continuing with 1 hour Quadbiking is an unforgettable experience. Your guide will help you to find the best track in desert. You can also try sandboarding, a  popular desert activity and take as many pictures as you want in the beautiful unlimited desert.",
+    "service-description-5":"After your Activity we will provide you with cold water & softdrinks and bring you back to your Hotel  safely.",
+
+    "good-before-tour": "Good to know before the Tour:",
+    "good-before-tour-1":"The duration of this activity is 4-hours which includes pick up and drop off",
+    "good-before-tour-2":"Quad Bikes segment is around 1 h",
+    "good-before-tour-3":"Quad biking is solely the participant’s responsibility. Guests are  recommended to take precautions when driving as any damage, injuries sustained, or  items lost during quad biking are not covered by insurance.",
+    "good-before-tour-4":" We shall not be responsible for any kind of loss, accident, sickness or injury.",
+    "good-before-tour-5":"All participants must sign an Indemnity Form before commencing the activity",
+    
+    "included":"Included:",
+    "included-1":"Pick up* and drop off*",
+    "included-2":"Quads and safety gear",
+    "included-3":"Water & softdrinks",
+    "included-4":"Short camel ride (can be repeated)",
+    "included-5":"Sandboarding",
+    "included-6":"Photographs in the desert",
+
+    "not-suitable-for":"Not suitable for:",
+    "not-suitable-for-1":"Children under 13 years",
+    "not-suitable-for-2":"Pregnant women",
+    "not-suitable-for-3":"People with back problems",
+    "not-suitable-for-4":"People with heart problems",
+
+    "pick-up-service":"Pick Up Service (Transportation):",
+    "pick-up-service-1":"Pickup is available from all Hotels in Dubai & Port Rashid",
+    "pick-up-service-2":"Pickup with extra charge is availible from Al Maha Resort, Jebel Ali, Bab Al Shams, Discovery garden and Investment City",
+    "pick-up-service-3":"Depending on your Location the pick-up time will be in the first 30 minutes of your  selected Time",
+    "pick-up-service-4":"If there is any change we will notifie you via WhatsApp, phone call or email",
+
+
+    "cancellation-policy":"Cancellation Policy",
+    "cancellation-policy-1":"To cancel or reschedule, please contact us at least 24 hours in advance.",
+    "cancellation-policy-2":"You can read",
+    "cancellation-policy-span":"The Terms",
+
+
+    "our-gallery":"our gallery",
+    
+      "faqs": {
+        "questions": [
+          "Do I need to bring my driving license, for riding a Quad or Buggy?",
+          "Can we customize our Tour?",
+          "How can I contact Pamir Traveller?",
+          "How long will it take to reach the tour?",
+          "Is there only non-vegetarian food available or do you also have arrangements for vegetarian food?",
+          "What should I wear on our tour?",
+          "What are the payment methods?"
+        ],
+        "answers": [
+          "If you have your own car or motorbike self-driving the Pamir Highway is probably the absolute best experience you can have!The roads are horrible and the going is slow, but having the time to go at your own pace is something you will really relish. Obviously the chances of picking up a decent car or motorbike in Central Asia isn’t huge, so if you’re considering this option you probably will be looking at bring your own vehicle from Europe.",
+          "Day 1 – Osh To Sary Mogol, Day 2 – Sary Moghul To Karakul,Day 3 – Karakul To Murghab,Day 4 – Murghab To Bulunkul,Day 5 – Bulunkul To Yamg",
+          "You can contact us using Contact at the head of the list!",
+          "About 5 days to complete our tour!",
+          "We offer both non-vegetarian and vegetarian food options. Additionally, we have a selection of traditional foods for you to enjoy.",
+          "",
+          "We accept cash, credit cards, and online payments."
+        ]
+      },
+
+    
+      "name":"First name",
+      "last-name":"Last name",
+      "email":"Email address",
+      "password":"Password",
+      "password-config":"Confirm password",
+      "phone":"Phone number",
+      "company":"Company",
+      "sign-up":"Sign Up",
+      "submit":"Submit",
+      
+
+      "tour1_title": "The Roof of the World Festival",
+      "tour1_description": "This trip takes you from the lands of ancient Sogdiana and Bactria to Pamir Mountains – a kingdom of glaciers and cliffs. You will follow the trail of Marco Polo and Alexander the Great, exploring the mystery of ancient Silk Road and enjoying the epic landscapes, turquoise alpine lakes, breathtaking snowcapped tops over 7000meters and the most hospitable people. The Roof of the World Festival became one of the key agents of change in promoting and building peaceful environment for cultural exchange and preserving of various cultural traditions and pluralistic cultural values among the populations living across in the Central and South Asian regions.",
+      
+      "tour2_title": "Along the Pamir Highway",
+      "tour2_description": "Travelling along the enchanting Pamir Highway, you will dig in magnificence of this remotest area undeservedly forgotten by the outside world, which still hide wonderful culture and traditions of the most hospitable people in the world. We travel through some of the most incredible landscapes you are ever likely to see, following the border with Afghanistan to Wakhan – tantalizingly close across the Panj River. Our trip takes us to long abandoned Silk Road fortresses and Buddhist",
+
+      "tour3_title": "Trekking - Zerafshan to Pamir",
+      "tour3_description": "This journey is for the ones, who want to leave the clutches of the civilization behind and drop himself deep in the wild, enjoying the breath taking sceneries of the nature. Trekking in Yagnob – one of the remotest but unspoiled and beautiful parts of Northern Tajikistan. Yagnobi people, who still kept the ancient language of Sogdiana, inhabited this place, during thousands of years. The second part of the trekking take place in Central Pamirs. Trekking along epic landscapes with overnights beside the turquoise alpine lakes, surrounded by snow-capped peaks. Meeting with super hospitable local shepherds is one the main highlight of this trip",
+
+      "tour4_title": "Trekking on Fedchenko World’s 2nd longest glacier",
+      "tour4_description": "This tour specially designed for a real adventure, with a demanding trekking without fixed paths (as the glacier changes a lot every year) or any accommodation, you will probably reach your physical limits. As a reward, you will take the unique opportunity to see the phenomenal kingdom of ice - Fedchenko Glacier, located in the heart of Pamir Mountains of Tajikistan. With a length of 75 km and a width of 2-3 km, Fedchenko is the longest mainland glacier in the world, outside of the polar glaciers and Greenland. Countless peaks of the region are still unnamed and unclimbed, since the entire region only occasionally visited by small expeditions. In many places, the access is only possible on foot and therefore quite cumbersome",
+
+      "tour5_title": "Horse riding adventure",
+      "tour5_description": "This two-week horse riding and trekking adventure allows you the time to dig in and fully experience the magnificence of the alpine lakes of Central Pamir of Tajikistan. Head into the Hindu Kush and Pamir mountain ranges as you travel by jeep, horse, and foot through this marvelous and little-visited region. You can make a deeper glance in culture and lifestyle of locals, travelling in mystic Wakhan and explore the landscapes from horseback, riding the wild paths in 10 days self-sufficiency with nature.",
+      "offered_daily": "Offered Daily",
+      "duration_half_day": "Half day",
+      "price_50_70": "50-70 €",
+      "see_all_tours": "See All Tours",
+
+
+      "rental-vehicles": "Rental Vehicles",
+      "half_day_safari_akamas": "Half Day Safari Akamas",
+      "half_day_safari_akamas_description": "Experience a half-day adventure with a guided self-drive tour...",
+      "offered_daily1": "Offered Daily",
+      "full_day_safari": "Full Day Safari",
+      "full_day_safari_description": "Lorem ipsum dolor sit amet, consectetur. Lorem ipsum dolor.",
+      "offered_daily2": "Offered Daily",
+      "full_day_safari2": "Full Day Safari",
+      "full_day_safari_description2": "Lorem ipsum dolor sit amet, consectetur. Lorem ipsum dolor.",
+      "full_day_safari3": "Full Day Safari",
+      "full_day_safari_description3": "Lorem ipsum dolor sit amet, consectetur. Lorem ipsum dolor.",
+      "full_day_safari4": "Full Day Safari",
+      "full_day_safari_description4": "Lorem ipsum dolor sit amet, consectetur. Lorem ipsum dolor.",
+
+
+
+      
+      "duration_full_day": "Full Day",
+      "half_day_safari_akamas_excursion": "Half Day Safari in Akamas",
+      "half_day_safari_akamas_description_excursion": "Join us for a half-day guided tour exploring the Akamas Peninsula...",
+      "offered_daily_excursion": "Available Every Day",
+      "full_day_jungle_safari": "Full Day Jungle Safari",
+      "full_day_jungle_safari_description": "Explore the depths of the jungle with our full-day guided safari. Witness the incredible wildlife and breathtaking scenery.",
+      "offered_daily2_excursion": "Daily Departures",
+      "desert_explorer_safari": "Desert Explorer Safari",
+      "desert_explorer_safari_description": "Embark on a full-day desert safari, experiencing the vast dunes and unique desert wildlife.",
+      "mountain_adventure_safari": "Mountain Adventure Safari",
+      "mountain_adventure_safari_description": "Spend a day exploring the rugged mountain terrain, with stunning views and diverse wildlife.",
+      "coastal_safari": "Coastal Safari",
+      "coastal_safari_description": "Enjoy a full day along the coast, discovering hidden beaches and marine life."
+
+      
+    
+
+
+  }
